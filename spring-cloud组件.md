@@ -9,14 +9,14 @@ spring cloud 组件部署
 业务服务：
 1.服务提供者 caicloud-provider-user，访问：http://10.60.11.1:31871
      服务：
-         /getUser/{id} 单个ID，用户信息
-         /get-all      获取用户列表
-         /           提交用户信息
+         /getUser/{id} 单个ID，用户信息；
+         /get-all      获取用户列表；
+         /           提交用户信息；
     
 2.服务消费者 caicloud-provider-user，访问：http://10.60.11.1:31871
 	服务：
-           /user/{id}      单个用户信息
-           /user/info/{id} 单个用户信息
-           /sleep/{times}  访问延迟 
+           /user/{id}      单个用户信息；
+           /user/info/{id} 单个用户信息；
+           /sleep/{times}  访问延迟 ；
 
     
